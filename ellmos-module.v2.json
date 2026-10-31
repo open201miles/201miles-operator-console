@@ -1,7 +1,7 @@
 {
   "schema": "ellmos.module.v2",
   "id": "ellmos-unified-gui",
-  "display_name": "ellmos-unified-gui",
+  "display_name": "ellmos-universal-gui",
   "category": "runtime",
   "kind": "ui",
   "status": "active",
@@ -10,7 +10,8 @@
     "operator.ui",
     "operator.console",
     "control.dashboard",
-    "unified-gui.host"
+    "unified-gui.host",
+    "universal-gui.host"
   ],
   "requires": [],
   "optional": [
@@ -46,5 +47,9 @@
     "path": ".",
     "repository": "https://github.com/ellmos-ai/ellmos-unified-gui"
   },
-  "adapters": []
+  "adapters": [],
+  "aliases": [
+    "ellmos-universal-gui",
+    "ellmos-unified-gui"
+  ]
 }

@@ -79,10 +79,10 @@ Notice = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/NOTICE"
 "Level 1 SBOM" = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/THIRD_PARTY_LICENSES.txt"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
-"Marketing Log" = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/MARKETING-LOG.txt"
 
 [project.scripts]
 unified-gui = "unified_gui.__main__:main"
+universal-gui = "universal_gui.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
