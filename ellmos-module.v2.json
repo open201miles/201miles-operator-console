@@ -45,7 +45,7 @@
   "source_of_truth": {
     "type": "git-repository",
     "path": ".",
-    "repository": "https://github.com/ellmos-ai/ellmos-unified-gui"
+    "repository": "https://github.com/open201miles/201miles-operator-console"
   },
   "adapters": [],
   "aliases": [

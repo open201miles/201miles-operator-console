@@ -1,6 +1,6 @@
 # Marketing & Discoverability Log - ellmos Unified GUI
 # Organisation: ellmos-ai | Umbrella: open-bricks
-# Primary Branch: master | Repository: https://github.com/ellmos-ai/ellmos-unified-gui
+# Primary Branch: master | Repository: https://github.com/open201miles/201miles-operator-console
 
 ================================================================================
 2026-10-03 - Pfad B: Discoverability, Visual Architecture, Bilingual Quick Navigation & Level 1 SBOM Audit
@@ -8,7 +8,7 @@
 - Remote GitHub Metadaten & Topics-Sättigung:
   - 20/20 GitHub Topics via `gh repo edit` voll gesättigt: desktop-app, gui, local-first, modular-ui, python, panel-host, operator-console, fastapi, htmx, zero-egress, multi-agent, governance, dashboard, llm-console, bach, ellmos, open-bricks, ellmos-ai, offline-first, ai-orchestration.
   - Repository Description geschärft: "Importable operator console for the ellmos/BACH ecosystem — capability-driven web panels over existing backends".
-  - Homepage URL verankert: "https://github.com/ellmos-ai/ellmos-unified-gui#readme".
+  - Homepage URL verankert: "https://github.com/open201miles/201miles-operator-console#readme".
 - Live-Traffic & Websichtbarkeits-Analyse:
   - 14-Tage GitHub Traffic: 2 Views / 1 Unique View; 320 Clones / 73 Unique Cloners.
   - Externe Websuche: 0 Treffer für "ellmos-unified-gui" / "ellmos Unified GUI" in externen Indizes. Hoher Bedarf an strukturierter Discoverability und RAG-Aufbereitung.
