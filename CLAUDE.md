@@ -28,7 +28,7 @@ vorhandenen Backends des Ökosystems.
 
 **Kanonischer Klon (entwickeln/committen/pushen):** `C:\_Local_DEV\repos\unified-gui`
 **OneDrive-Arbeits-/Deploykopie (ohne `.git`, Plan D):** `~/OneDrive/.TOPICS/.AI/.MODULES/.RUNTIME/ellmos-unified-gui` — nach jedem Push per robocopy nachziehen (siehe `unified-gui.repo.md` dort)
-**Repository:** privat, `https://github.com/ellmos-ai/ellmos-unified-gui` (kanonischer GitHub-Name; lokaler Klonname bleibt `unified-gui`)
+**Repository:** privat, `https://github.com/open201miles/201miles-operator-console` (kanonischer GitHub-Name; lokaler Klonname bleibt `unified-gui`)
 **Sprache/Stack:** Python 3.10+, FastAPI + Jinja2/HTMX + Vanilla-JS (KEIN Build-Schritt)
 
 ## Rolle & Stil

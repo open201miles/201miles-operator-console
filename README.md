@@ -3,7 +3,7 @@
 
 [🇩🇪 Deutsch](README_de.md) | 🇬🇧 English
 
-[![CI](https://github.com/ellmos-ai/ellmos-unified-gui/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-unified-gui/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml)
 [![Verified: 2026-10-03](https://img.shields.io/badge/Verified-2026--10--03-blue.svg)](#sec-01)
 [![Tests](https://img.shields.io/badge/tests-280%2B%20passed%20%7C%20100%25%20green-brightgreen.svg)](#sec-15)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -168,7 +168,7 @@ This module serves as the access point into **ControlRoom** — the unified prod
 
 Both existing layers are kept developed side by side on purpose (decision K7, no head start for either) and are steered from the same wheelhouse. A lighthouse stands for the overview a pilot needs across the whole ecosystem's waters, and the individual backends this module surfaces are the swimmers and divers below deck. The technical module name (`ellmos-unified-gui`, import name `unified_gui`, manifest id unchanged) stays exactly as it is.
 
-**Not the same ocean as `open-ocean`:** `ellmos-ai/open-ocean` is a separate repository with its own water image describing release readiness and maturity gates (component green -> bundle green -> everything green -> open-ocean). Wheelhouse describes *how you steer and reach existing modules today*; open-ocean describes *when and how the wider ecosystem becomes releasable*.
+**Not the same ocean as `open-ocean`:** `open201miles/201miles-adaptive-installer` is a separate repository with its own water image describing release readiness and maturity gates (component green -> bundle green -> everything green -> open-ocean). Wheelhouse describes *how you steer and reach existing modules today*; open-ocean describes *when and how the wider ecosystem becomes releasable*.
 
 ---
 

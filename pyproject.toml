@@ -67,16 +67,16 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/ellmos-unified-gui"
-Repository = "https://github.com/ellmos-ai/ellmos-unified-gui"
-Documentation = "https://github.com/ellmos-ai/ellmos-unified-gui#readme"
-Issues = "https://github.com/ellmos-ai/ellmos-unified-gui/issues"
-Changelog = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/SECURITY.md"
-Notice = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/NOTICE"
-"Third-Party Licenses" = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/THIRD_PARTY_LICENSES.md"
-"Third-Party Licenses (Text)" = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/THIRD_PARTY_LICENSES.txt"
-"Level 1 SBOM" = "https://github.com/ellmos-ai/ellmos-unified-gui/blob/master/THIRD_PARTY_LICENSES.txt"
+Homepage = "https://github.com/open201miles/201miles-operator-console"
+Repository = "https://github.com/open201miles/201miles-operator-console"
+Documentation = "https://github.com/open201miles/201miles-operator-console#readme"
+Issues = "https://github.com/open201miles/201miles-operator-console/issues"
+Changelog = "https://github.com/open201miles/201miles-operator-console/blob/master/CHANGELOG.md"
+Security = "https://github.com/open201miles/201miles-operator-console/blob/master/SECURITY.md"
+Notice = "https://github.com/open201miles/201miles-operator-console/blob/master/NOTICE"
+"Third-Party Licenses" = "https://github.com/open201miles/201miles-operator-console/blob/master/THIRD_PARTY_LICENSES.md"
+"Third-Party Licenses (Text)" = "https://github.com/open201miles/201miles-operator-console/blob/master/THIRD_PARTY_LICENSES.txt"
+"Level 1 SBOM" = "https://github.com/open201miles/201miles-operator-console/blob/master/THIRD_PARTY_LICENSES.txt"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
 

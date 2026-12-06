@@ -3,7 +3,7 @@
 
 🇩🇪 Deutsch | [🇬🇧 English](README.md)
 
-[![CI](https://github.com/ellmos-ai/ellmos-unified-gui/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-unified-gui/actions/workflows/ci.yml)
+[![CI](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml)
 [![Verifiziert: 2026-10-03](https://img.shields.io/badge/Verifiziert-2026--10--03-blue.svg)](#sec-01)
 [![Tests](https://img.shields.io/badge/Tests-280%2B%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen.svg)](#sec-15)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
@@ -168,7 +168,7 @@ Dieses Modul dient als Zugang zu **ControlRoom** — dem vereinheitlichten Produ
 
 Beide bestehenden Ebenen werden bewusst nebeneinander entwickelt (Entscheidung K7, kein Vorlauf für eine der beiden) und aus demselben Steuerstand gelenkt. Ein Leuchtturm steht für den Überblick, den ein Lotse über die gesamten Gewässer des Ökosystems benötigt; die einzelnen Backends, die dieses Modul an die Oberfläche bringt, sind die Schwimmer und Taucher unter Deck. Der technische Modulname (`ellmos-unified-gui`, Importname `unified_gui`, Manifest-ID unverändert) bleibt exakt bestehen.
 
-**Nicht derselbe Ozean wie `open-ocean`:** `ellmos-ai/open-ocean` ist ein separates Repositorium mit eigenem Wasserbild, das Reifegrad- und Veröffentlichungstore beschreibt (Komponente grün -> Bundle grün -> alles grün -> open-ocean). Wheelhouse beschreibt, *wie Sie die bestehenden Module heute erreichen und steuern*; open-ocean beschreibt, *wann und wie das Gesamtsystem veröffentlichungsreif wird*.
+**Nicht derselbe Ozean wie `open-ocean`:** `open201miles/201miles-adaptive-installer` ist ein separates Repositorium mit eigenem Wasserbild, das Reifegrad- und Veröffentlichungstore beschreibt (Komponente grün -> Bundle grün -> alles grün -> open-ocean). Wheelhouse beschreibt, *wie Sie die bestehenden Module heute erreichen und steuern*; open-ocean beschreibt, *wann und wie das Gesamtsystem veröffentlichungsreif wird*.
 
 ---
 
