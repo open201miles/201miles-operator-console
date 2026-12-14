@@ -2,6 +2,10 @@
 
 ## [Unreleased] (v0.9.0)
 
+### Security
+
+- **Security contact fallback (2026-12-14):** `SECURITY.md` asked for "a private maintainer channel" without naming one, and private vulnerability reporting is not enabled for this repository. It now links GitHub Private Vulnerability Reporting and, as fallback, a detail-free "Security contact request" issue; there is no monitored security mailbox and response times are best effort. `test_release_hygiene_files_exist` asserts both links (no new test case, test count unchanged).
+
 ### Added
 
 - **Pfad B Marketing, Discoverability, Visual Architecture & Level 1 SBOM Audit (2026-10-03):**
