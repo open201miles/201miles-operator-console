@@ -17,6 +17,18 @@ response bodies. Logging is best effort and is neither an authorization control 
 tamper-proof ledger. Protect `~/.ellmos/unified-gui/audit.jsonl` with account-local file
 permissions and an appropriate retention policy.
 
+## Reporting a vulnerability
+
 Do not report a vulnerability by posting credentials, personal paths, production logs or
 backend data in a public issue. Use a private maintainer channel and provide the smallest
-synthetic reproduction.
+synthetic reproduction:
+
+- **Private channel:** [GitHub Private Vulnerability Reporting](https://github.com/open201miles/201miles-operator-console/security/advisories/new).
+- **Fallback if that link shows no reporting form** (private reporting is not enabled for
+  this repository): open a
+  [detail-free security contact request](https://github.com/open201miles/201miles-operator-console/issues/new?title=Security%20contact%20request)
+  that contains only the words "Security contact request" - no vulnerability details,
+  logs, paths or data. A maintainer will then arrange a private channel.
+- There is currently no monitored security mailbox; please do not report by e-mail.
+
+Response times are best effort; there is no contractual response guarantee.

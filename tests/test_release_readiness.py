@@ -65,6 +65,13 @@ def test_release_hygiene_files_exist() -> None:
     manifest = (ROOT / "MANIFEST.in").read_text(encoding="utf-8")
     assert "recursive-include docs *.md" in manifest
     assert "include SECURITY.md THIRD_PARTY_LICENSES.md" in manifest
+    # PVR is disabled for this repository: SECURITY.md must name a working, detail-free path.
+    security = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
+    assert f"{REPOSITORY_URL}/security/advisories/new" in security
+    assert f"{REPOSITORY_URL}/issues/new?title=Security%20contact%20request" in security
+    assert "no monitored security mailbox" in security
+    for dead in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+        assert dead not in security
 
 
 def test_todo_exposes_machine_readable_status_table() -> None:
