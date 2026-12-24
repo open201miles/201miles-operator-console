@@ -51,4 +51,4 @@ ellmos Unified GUI strictly adheres to ten foundational governance and runtime i
 - INV-MOUNT-07: Embedding (Dual-Mode Embedding Parity: Identical panel features available in standalone mode or mounted sub-app via mount())
 - INV-HOST-08: Portability (Host-Neutral Paths: Standardized ~ expansion and cascading hostname configurations in unified-gui.config.json)
 - INV-ZERO-09: Simplicity (Zero Frontend Build Overhead: Pure FastAPI + Jinja2 + HTMX; zero node/npm build dependencies)
-- INV-SLA-10: Security SLA (48-Hour Acknowledgment & 5-Day Triage: Formal incident response commitments for security reports under § 521 BGB Gefälligkeitsrecht)
+- INV-SLA-10: Security SLA (48-Hour Acknowledgment & 5-Day Triage: Formal incident response goals for security reports under § 521 BGB Gefälligkeitsrecht)
