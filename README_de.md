@@ -5,7 +5,6 @@
 
 [![CI](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/201miles-operator-console/actions/workflows/ci.yml)
 [![Verifiziert: 2026-10-03](https://img.shields.io/badge/Verifiziert-2026--10--03-blue.svg)](#sec-01)
-[![Tests](https://img.shields.io/badge/Tests-280%2B%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen.svg)](#sec-15)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-yellow.svg)](LICENSE)
 [![Urheberschaft: NOTICE](https://img.shields.io/badge/Urheberschaft-NOTICE-lightgrey.svg)](NOTICE)
 [![SBOM: Plain-Text](https://img.shields.io/badge/SBOM-Plain--Text-informational.svg)](THIRD_PARTY_LICENSES.txt)
@@ -192,7 +191,7 @@ Beide bestehenden Ebenen werden bewusst nebeneinander entwickelt (Entscheidung K
 | `INV-MOUNT-07` | Einhängung | Einhänge-Parität: Identische Funktionen im Standalone-Betrieb oder als Sub-App verfügbar. | `src/unified_gui/web/app.py`; `mount()` Tests |
 | `INV-HOST-08` | Portabilität | Host-Neutrale Pfade: Standardisierte `~`-Expansion und kaskadierende Rechner-Konfigurationen. | `src/unified_gui/config.py`; `tests/test_p8_console_root.py` |
 | `INV-ZERO-09` | Einfachheit | Null Frontend-Build-Overhead: Reines FastAPI + Jinja2 + HTMX; null Node-/NPM-Abhängigkeiten. | Repositorium-Inventar; keine `package.json` |
-| `INV-SLA-10` | Sicherheits-SLA | 48-Stunden-Bestätigung & 5-Tage-Triage: Formelle Reaktionszusage bei Sicherheitsmeldungen. | `SECURITY.md`; Maintainer-Triage-Richtlinie |
+| `INV-SLA-10` | Sicherheits-SLA | 48-Stunden-Bestätigung & 5-Tage-Triage: Formelle Reaktionsfrist bei Sicherheitsmeldungen. | `SECURITY.md`; Maintainer-Triage-Richtlinie |
 
 ---
 
@@ -306,12 +305,12 @@ Jede zustandsändernde HTTP-Anfrage (`POST`, `PUT`, `PATCH`, `DELETE`) über all
 <a id="sec-12"></a>
 ## 12. Ziel-Personas & Suchanfragen hoher Absicht
 
-| Persona-Code | Ziel-Persona | Operativer Schwerpunkt | Suchanfragen mit hoher Absicht |
-|---|---|---|---|
-| `[PERSONA-01]` | Lokaler KI- & Agenten-Architekt | Autonome Multi-Agenten-Koordination | "local-first operator console for LLM agents", "unified dashboard for multi-agent workflows", "FastAPI HTMX LLM admin UI" |
-| `[PERSONA-02]` | Enterprise Governance & Sicherheitsleiter | Air-Gapped Datenschutz und Prüfbarkeit | "zero egress AI management dashboard", "air-gapped LLM operator panel", "append-only JSONL audit log agent console" |
-| `[PERSONA-03]` | Modularer Open-Source-Entwickler | Erweiterbare Web-Dashboards ohne Build-Schritt | "importable FastAPI mountable admin panel", "capability-driven UI adapter architecture", "zero build step HTMX operator dashboard" |
-| `[PERSONA-04]` | Compliance & AI Act Auditor | Provenienz-Verfolgung und gesetzliche Klarheit | "open source AI governance console", "BGB 521 statutory open source disclaimer", "SBOM compliant local AI tools" |
+| Persona-Code | Ziel-Persona | Operativer Schwerpunkt |
+|---|---|---|
+| `[PERSONA-01]` | Lokaler KI- & Agenten-Architekt | Autonome Multi-Agenten-Koordination |
+| `[PERSONA-02]` | Enterprise Governance & Sicherheitsleiter | Air-Gapped Datenschutz und Prüfbarkeit |
+| `[PERSONA-03]` | Modularer Open-Source-Entwickler | Erweiterbare Web-Dashboards ohne Build-Schritt |
+| `[PERSONA-04]` | Compliance & AI Act Auditor | Provenienz-Verfolgung und gesetzliche Klarheit |
 
 ---
 
